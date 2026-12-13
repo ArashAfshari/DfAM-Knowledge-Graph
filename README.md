@@ -34,7 +34,7 @@ technology they belong to. New columns in a catalogue can be used in
 conditions (`material.<column> == value`) and as `catalogue_field` of a node.
 After adding a new category, refresh the browser page.
 
-## The Knowledge Graph incudes:
+## The Knowledge Graph includes:
 
 - **Scenario** = AM technology + machine + material + your switches. The
   technology (an ISO/ASTM 52900 process family from `process_families`) is
