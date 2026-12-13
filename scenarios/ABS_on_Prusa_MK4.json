@@ -1,0 +1,18 @@
+{
+  "name": "ABS on Prusa MK4",
+  "process": "MEX",
+  "machine": "prusa_mk4",
+  "material": "abs",
+  "category_states": {},
+  "node_states": {},
+  "link_states": {},
+  "objectives": [
+    "o_tens",
+    "o_ra",
+    "o_dim"
+  ],
+  "include_drafts": true,
+  "max_detail": 4,
+  "direct_links": "auto",
+  "notes": "Example scenario."
+}

@@ -1,0 +1,1036 @@
+{
+ "summary_A": {
+  "nodes": 159,
+  "active": 109,
+  "fixed": 12,
+  "disabled": 4,
+  "na": 34,
+  "links": 452,
+  "links_on": 303,
+  "links_off": 149,
+  "influence_edges": 282,
+  "influence_links": 426
+ },
+ "summary_B": {
+  "nodes": 159,
+  "active": 107,
+  "fixed": 12,
+  "disabled": 4,
+  "na": 36,
+  "links": 452,
+  "links_on": 295,
+  "links_off": 157,
+  "influence_edges": 275,
+  "influence_links": 426
+ },
+ "A": {
+  "o_part_load": {
+   "n_levers": 45,
+   "active": [
+    [
+     "Wall thickness",
+     "mixed",
+     3,
+     1,
+     8
+    ],
+    [
+     "Number of perimeters",
+     "+",
+     3,
+     1,
+     3
+    ],
+    [
+     "Infill density",
+     "+",
+     3,
+     1,
+     1
+    ],
+    [
+     "Path spacing (air gap)",
+     "-",
+     3,
+     2,
+     8
+    ],
+    [
+     "Raster angle (to load direction)",
+     "-",
+     3,
+     2,
+     4
+    ],
+    [
+     "Bulk strength & stiffness",
+     "+",
+     3,
+     2,
+     1
+    ],
+    [
+     "Reinforcement type",
+     "depends",
+     3,
+     2,
+     1
+    ],
+    [
+     "Build orientation",
+     "depends",
+     3,
+     3,
+     6
+    ]
+   ],
+   "fixed": [
+    [
+     "Hotend temperature & melt capacity",
+     "mixed"
+    ],
+    [
+     "Extruder type",
+     "depends"
+    ],
+    [
+     "Kinematics & frame stiffness",
+     "depends"
+    ],
+    [
+     "Motion dynamics capability",
+     "+"
+    ],
+    [
+     "Part-cooling system",
+     "mixed"
+    ]
+   ]
+  },
+  "o_dim": {
+   "n_levers": 34,
+   "active": [
+    [
+     "Infill density",
+     "depends",
+     2,
+     2,
+     1
+    ],
+    [
+     "Bed temperature",
+     "+",
+     2,
+     4,
+     3
+    ],
+    [
+     "Print speed",
+     "mixed",
+     2,
+     4,
+     3
+    ],
+    [
+     "Ambient humidity",
+     "+",
+     2,
+     4,
+     2
+    ],
+    [
+     "Chamber temperature",
+     "mixed",
+     2,
+     4,
+     2
+    ],
+    [
+     "Layer height",
+     "+",
+     2,
+     4,
+     2
+    ],
+    [
+     "Layer type",
+     "depends",
+     2,
+     4,
+     2
+    ],
+    [
+     "Moisture content of the filament",
+     "+",
+     2,
+     4,
+     2
+    ]
+   ],
+   "fixed": [
+    [
+     "Positioning accuracy",
+     "-"
+    ],
+    [
+     "Hotend temperature & melt capacity",
+     "mixed"
+    ],
+    [
+     "Extruder type",
+     "depends"
+    ],
+    [
+     "Kinematics & frame stiffness",
+     "depends"
+    ],
+    [
+     "Motion dynamics capability",
+     "-"
+    ],
+    [
+     "Part-cooling system",
+     "-"
+    ]
+   ]
+  },
+  "o_time": {
+   "n_levers": 16,
+   "active": [
+    [
+     "Infill density",
+     "+",
+     3,
+     1,
+     1
+    ],
+    [
+     "Layer height",
+     "-",
+     3,
+     1,
+     1
+    ],
+    [
+     "Number of perimeters",
+     "+",
+     3,
+     1,
+     1
+    ],
+    [
+     "Part size / volume",
+     "+",
+     3,
+     1,
+     1
+    ],
+    [
+     "Print speed",
+     "-",
+     3,
+     1,
+     1
+    ],
+    [
+     "Extrusion width",
+     "-",
+     2,
+     1,
+     1
+    ],
+    [
+     "Path spacing (air gap)",
+     "-",
+     2,
+     1,
+     1
+    ],
+    [
+     "Build orientation",
+     "depends",
+     2,
+     4,
+     2
+    ]
+   ],
+   "fixed": [
+    [
+     "Motion dynamics capability",
+     "-"
+    ]
+   ]
+  },
+  "conflicts": [
+   [
+    "Infill density",
+    "Part load capacity",
+    "+",
+    "Build time",
+    "+",
+    3
+   ],
+   [
+    "Number of perimeters",
+    "Part load capacity",
+    "+",
+    "Build time",
+    "+",
+    3
+   ],
+   [
+    "Path spacing (air gap)",
+    "Part load capacity",
+    "-",
+    "Build time",
+    "-",
+    2
+   ],
+   [
+    "Layer height",
+    "Dimensional deviation",
+    "+",
+    "Build time",
+    "-",
+    2
+   ],
+   [
+    "Top / bottom layers",
+    "Part load capacity",
+    "+",
+    "Build time",
+    "+",
+    1
+   ],
+   [
+    "Extrusion width",
+    "Dimensional deviation",
+    "+",
+    "Build time",
+    "-",
+    1
+   ]
+  ],
+  "possible": [
+   [
+    "Layer height",
+    "Part load capacity",
+    "mixed",
+    "Build time",
+    "-"
+   ],
+   [
+    "Infill density",
+    "Part load capacity",
+    "+",
+    "Dimensional deviation",
+    "depends"
+   ],
+   [
+    "Infill density",
+    "Dimensional deviation",
+    "depends",
+    "Build time",
+    "+"
+   ],
+   [
+    "Ambient humidity",
+    "Part load capacity",
+    "mixed",
+    "Dimensional deviation",
+    "+"
+   ],
+   [
+    "Bed temperature",
+    "Part load capacity",
+    "mixed",
+    "Dimensional deviation",
+    "+"
+   ],
+   [
+    "Build orientation",
+    "Part load capacity",
+    "depends",
+    "Build time",
+    "depends"
+   ],
+   [
+    "Chamber temperature",
+    "Part load capacity",
+    "mixed",
+    "Dimensional deviation",
+    "mixed"
+   ],
+   [
+    "Deposition order",
+    "Part load capacity",
+    "depends",
+    "Dimensional deviation",
+    "depends"
+   ],
+   [
+    "Extrusion width",
+    "Part load capacity",
+    "mixed",
+    "Build time",
+    "-"
+   ],
+   [
+    "Fan cooling",
+    "Part load capacity",
+    "mixed",
+    "Dimensional deviation",
+    "-"
+   ],
+   [
+    "Flow multiplier",
+    "Part load capacity",
+    "+",
+    "Dimensional deviation",
+    "depends"
+   ],
+   [
+    "Holes, notches & fillet radii",
+    "Part load capacity",
+    "depends",
+    "Dimensional deviation",
+    "depends"
+   ]
+  ]
+ },
+ "B": {
+  "o_part_load": {
+   "n_levers": 45,
+   "active": [
+    [
+     "Wall thickness",
+     "mixed",
+     3,
+     1,
+     5
+    ],
+    [
+     "Number of perimeters",
+     "+",
+     3,
+     1,
+     3
+    ],
+    [
+     "Infill density",
+     "+",
+     3,
+     1,
+     1
+    ],
+    [
+     "Path spacing (air gap)",
+     "-",
+     3,
+     2,
+     8
+    ],
+    [
+     "Raster angle (to load direction)",
+     "-",
+     3,
+     2,
+     4
+    ],
+    [
+     "Bulk strength & stiffness",
+     "+",
+     3,
+     2,
+     1
+    ],
+    [
+     "Reinforcement type",
+     "depends",
+     3,
+     2,
+     1
+    ],
+    [
+     "Build orientation",
+     "depends",
+     3,
+     3,
+     6
+    ]
+   ],
+   "fixed": [
+    [
+     "Hotend temperature & melt capacity",
+     "mixed"
+    ],
+    [
+     "Extruder type",
+     "depends"
+    ],
+    [
+     "Kinematics & frame stiffness",
+     "depends"
+    ],
+    [
+     "Motion dynamics capability",
+     "+"
+    ],
+    [
+     "Part-cooling system",
+     "mixed"
+    ]
+   ]
+  },
+  "o_dim": {
+   "n_levers": 29,
+   "active": [
+    [
+     "Infill density",
+     "depends",
+     2,
+     2,
+     1
+    ],
+    [
+     "Print speed",
+     "mixed",
+     2,
+     4,
+     3
+    ],
+    [
+     "Ambient humidity",
+     "+",
+     2,
+     4,
+     2
+    ],
+    [
+     "Bed temperature",
+     "mixed",
+     2,
+     4,
+     2
+    ],
+    [
+     "Layer type",
+     "depends",
+     2,
+     4,
+     2
+    ],
+    [
+     "Moisture content of the filament",
+     "+",
+     2,
+     4,
+     2
+    ],
+    [
+     "Chamber temperature",
+     "-",
+     2,
+     4,
+     1
+    ],
+    [
+     "Deposition order",
+     "depends",
+     2,
+     4,
+     1
+    ]
+   ],
+   "fixed": [
+    [
+     "Positioning accuracy",
+     "-"
+    ],
+    [
+     "Hotend temperature & melt capacity",
+     "mixed"
+    ],
+    [
+     "Extruder type",
+     "depends"
+    ],
+    [
+     "Kinematics & frame stiffness",
+     "depends"
+    ],
+    [
+     "Motion dynamics capability",
+     "-"
+    ]
+   ]
+  },
+  "o_time": {
+   "n_levers": 16,
+   "active": [
+    [
+     "Infill density",
+     "+",
+     3,
+     1,
+     1
+    ],
+    [
+     "Layer height",
+     "-",
+     3,
+     1,
+     1
+    ],
+    [
+     "Number of perimeters",
+     "+",
+     3,
+     1,
+     1
+    ],
+    [
+     "Part size / volume",
+     "+",
+     3,
+     1,
+     1
+    ],
+    [
+     "Print speed",
+     "-",
+     3,
+     1,
+     1
+    ],
+    [
+     "Extrusion width",
+     "-",
+     2,
+     1,
+     1
+    ],
+    [
+     "Path spacing (air gap)",
+     "-",
+     2,
+     1,
+     1
+    ],
+    [
+     "Build orientation",
+     "depends",
+     2,
+     4,
+     2
+    ]
+   ],
+   "fixed": [
+    [
+     "Motion dynamics capability",
+     "-"
+    ]
+   ]
+  },
+  "conflicts": [
+   [
+    "Infill density",
+    "Part load capacity",
+    "+",
+    "Build time",
+    "+",
+    3
+   ],
+   [
+    "Number of perimeters",
+    "Part load capacity",
+    "+",
+    "Build time",
+    "+",
+    3
+   ],
+   [
+    "Path spacing (air gap)",
+    "Part load capacity",
+    "-",
+    "Build time",
+    "-",
+    2
+   ],
+   [
+    "Top / bottom layers",
+    "Part load capacity",
+    "+",
+    "Build time",
+    "+",
+    1
+   ],
+   [
+    "Layer height",
+    "Dimensional deviation",
+    "+",
+    "Build time",
+    "-",
+    1
+   ]
+  ],
+  "possible": [
+   [
+    "Layer height",
+    "Part load capacity",
+    "mixed",
+    "Build time",
+    "-"
+   ],
+   [
+    "Infill density",
+    "Part load capacity",
+    "+",
+    "Dimensional deviation",
+    "depends"
+   ],
+   [
+    "Infill density",
+    "Dimensional deviation",
+    "depends",
+    "Build time",
+    "+"
+   ],
+   [
+    "Ambient humidity",
+    "Part load capacity",
+    "mixed",
+    "Dimensional deviation",
+    "+"
+   ],
+   [
+    "Bed temperature",
+    "Part load capacity",
+    "mixed",
+    "Dimensional deviation",
+    "mixed"
+   ],
+   [
+    "Build orientation",
+    "Part load capacity",
+    "depends",
+    "Build time",
+    "depends"
+   ],
+   [
+    "Chamber temperature",
+    "Part load capacity",
+    "mixed",
+    "Dimensional deviation",
+    "-"
+   ],
+   [
+    "Deposition order",
+    "Part load capacity",
+    "depends",
+    "Dimensional deviation",
+    "depends"
+   ],
+   [
+    "Extrusion width",
+    "Part load capacity",
+    "mixed",
+    "Build time",
+    "-"
+   ],
+   [
+    "Flow multiplier",
+    "Part load capacity",
+    "+",
+    "Dimensional deviation",
+    "depends"
+   ],
+   [
+    "Holes, notches & fillet radii",
+    "Part load capacity",
+    "depends",
+    "Dimensional deviation",
+    "depends"
+   ],
+   [
+    "Layer type",
+    "Part load capacity",
+    "depends",
+    "Dimensional deviation",
+    "depends"
+   ]
+  ]
+ },
+ "compare": {
+  "attributes": [
+   [
+    "Polymer class",
+    "semi-crystalline",
+    "amorphous",
+    [
+     [
+      "Dimensional deviation",
+      "depends",
+      "not decidable"
+     ]
+    ]
+   ],
+   [
+    "Glass transition temperature",
+    57,
+    104,
+    [
+     [
+      "Part load capacity",
+      "-",
+      "A better"
+     ]
+    ]
+   ],
+   [
+    "Thermal contraction tendency",
+    "low",
+    "high",
+    [
+     [
+      "Dimensional deviation",
+      "+",
+      "A better"
+     ]
+    ]
+   ],
+   [
+    "Melt fluidity (melt flow rate)",
+    "MFR 9-11 g/10 min (210 \u00b0C, 2.16 kg)",
+    "MVR 24.2 cm\u00b3/10 min (260 \u00b0C, 5 kg)",
+    [
+     [
+      "Part load capacity",
+      "mixed",
+      "not decidable"
+     ],
+     [
+      "Dimensional deviation",
+      "+",
+      "not decidable"
+     ]
+    ]
+   ],
+   [
+    "Moisture content of the filament",
+    0.13,
+    NaN,
+    [
+     [
+      "Part load capacity",
+      "mixed",
+      "not decidable"
+     ],
+     [
+      "Dimensional deviation",
+      "+",
+      "not decidable"
+     ]
+    ]
+   ],
+   [
+    "Heat deflection temperature",
+    55,
+    96,
+    []
+   ],
+   [
+    "Bulk strength & stiffness",
+    51,
+    36.3,
+    [
+     [
+      "Part load capacity",
+      "+",
+      "A better"
+     ]
+    ]
+   ],
+   [
+    "Density",
+    1.24,
+    1.04,
+    []
+   ],
+   [
+    "Filament diameter consistency",
+    "1.75 \u00b1 0.02",
+    NaN,
+    [
+     [
+      "Part load capacity",
+      "+",
+      "not decidable"
+     ],
+     [
+      "Dimensional deviation",
+      "-",
+      "not decidable"
+     ]
+    ]
+   ],
+   [
+    "Recommended processing window",
+    "200-220",
+    "240-260",
+    []
+   ]
+  ],
+  "links_only_A": [
+   [
+    "K018",
+    "Melting temperature",
+    "Nozzle temperature"
+   ],
+   [
+    "L057",
+    "Crystallinity",
+    "Interlayer bonding"
+   ],
+   [
+    "L061",
+    "Crystallinity",
+    "Thermal contraction"
+   ],
+   [
+    "L123",
+    "Cooling rate",
+    "Crystallinity"
+   ],
+   [
+    "L124",
+    "Bed temperature",
+    "Crystallinity"
+   ],
+   [
+    "L126",
+    "Additives & pigments",
+    "Crystallinity"
+   ],
+   [
+    "L194",
+    "Crystallinity",
+    "Tensile strength"
+   ],
+   [
+    "L205",
+    "Crystallinity",
+    "Stiffness (modulus)"
+   ],
+   [
+    "L229",
+    "Crystallinity",
+    "Impact strength"
+   ],
+   [
+    "L242",
+    "Crystallinity",
+    "Creep resistance"
+   ]
+  ],
+  "links_only_B": [
+   [
+    "L365",
+    "Fan cooling",
+    "Dimensional deviation"
+   ],
+   [
+    "L416",
+    "Bed temperature",
+    "Shrinkage"
+   ]
+  ],
+  "lever_changes": {
+   "Part load capacity": [],
+   "Dimensional deviation": [
+    [
+     "Bed temperature",
+     "+",
+     "mixed"
+    ],
+    [
+     "Chamber temperature",
+     "mixed",
+     "-"
+    ],
+    [
+     "Layer height",
+     "+",
+     "+"
+    ],
+    [
+     "Fan cooling",
+     "-",
+     "-"
+    ],
+    [
+     "Additives & pigments",
+     "depends",
+     null
+    ],
+    [
+     "Ambient temperature",
+     "+",
+     null
+    ],
+    [
+     "Extrusion width",
+     "+",
+     null
+    ],
+    [
+     "Wall thickness",
+     "+",
+     null
+    ],
+    [
+     "Part-cooling system",
+     "-",
+     null
+    ]
+   ],
+   "Build time": []
+  }
+ },
+ "paths_A": [
+  [
+   "-",
+   "Nozzle temperature > Thermal degradation of the polymer > Tensile strength > Part load capacity"
+  ],
+  [
+   "-",
+   "Nozzle temperature > Melt temperature & fluidity at the nozzle > Start/stop & seam defects > Stress concentration > Part load capacity"
+  ],
+  [
+   "-",
+   "Nozzle temperature > Melt temperature & fluidity at the nozzle > Overhang defects > Surface roughness (Ra, Rz) > Stress concentration > Part load capacity"
+  ],
+  [
+   "+",
+   "Nozzle temperature > Melt temperature & fluidity at the nozzle > Interface temperature at deposition > Interlayer weld time above Tg > Interlayer bonding > Tensile strength > Part load capacity"
+  ]
+ ],
+ "paths_B": [
+  [
+   "-",
+   "Nozzle temperature > Thermal degradation of the polymer > Tensile strength > Part load capacity"
+  ],
+  [
+   "-",
+   "Nozzle temperature > Melt temperature & fluidity at the nozzle > Start/stop & seam defects > Stress concentration > Part load capacity"
+  ],
+  [
+   "-",
+   "Nozzle temperature > Melt temperature & fluidity at the nozzle > Overhang defects > Surface roughness (Ra, Rz) > Stress concentration > Part load capacity"
+  ],
+  [
+   "+",
+   "Nozzle temperature > Melt temperature & fluidity at the nozzle > Interface temperature at deposition > Interlayer weld time above Tg > Interlayer bonding > Tensile strength > Part load capacity"
+  ]
+ ]
+}

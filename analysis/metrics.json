@@ -1,0 +1,281 @@
+{
+ "nodes": 159,
+ "nodes_by_layer": {
+  "input": 94,
+  "output": 39,
+  "mechanism": 26
+ },
+ "inputs_by_category": {
+  "Process parameters": 36,
+  "Material (feedstock)": 16,
+  "Machine": 12,
+  "Path": 10,
+  "Geometry": 9,
+  "Post-processing": 6,
+  "Build setup": 3,
+  "Environment": 2
+ },
+ "outputs_by_category": {
+  "Mechanical properties": 11,
+  "Material (as printed)": 8,
+  "Geometric accuracy": 5,
+  "Surface quality": 4,
+  "Production": 4,
+  "Part performance": 3,
+  "Manufacturability": 3,
+  "Mass": 1
+ },
+ "links": 452,
+ "influences": 426,
+ "direct": 64,
+ "mechanistic": 362,
+ "constrains": 26,
+ "with_conditions": 42,
+ "with_moderators": 31,
+ "detail_levels": {
+  "1": 47,
+  "2": 66,
+  "3": 63,
+  "4": 276
+ },
+ "signs": {
+  "+": 224,
+  "-": 109,
+  "category": 66,
+  "": 26,
+  "optimum": 11,
+  "?": 10,
+  "none": 6
+ },
+ "evidence_rows": 250,
+ "sources": 102,
+ "links_with_evidence": 146,
+ "verified_links": 0,
+ "hub_mechanisms": [
+  {
+   "id": "x_bond_z",
+   "label": "Interlayer bonding",
+   "into": 13,
+   "out": 8
+  },
+  {
+   "id": "x_solid",
+   "label": "Solid fraction / load-bearing cross-section",
+   "into": 4,
+   "out": 12
+  },
+  {
+   "id": "x_loadalign",
+   "label": "Alignment of deposition with the load path",
+   "into": 6,
+   "out": 10
+  },
+  {
+   "id": "x_flowc",
+   "label": "Extrusion consistency",
+   "into": 8,
+   "out": 6
+  },
+  {
+   "id": "x_cool",
+   "label": "Cooling rate",
+   "into": 8,
+   "out": 4
+  },
+  {
+   "id": "x_rstress",
+   "label": "Residual stress",
+   "into": 10,
+   "out": 2
+  },
+  {
+   "id": "x_overh",
+   "label": "Overhang defects",
+   "into": 9,
+   "out": 3
+  },
+  {
+   "id": "x_stresscon",
+   "label": "Stress concentration",
+   "into": 6,
+   "out": 6
+  }
+ ],
+ "n_objectives": 35,
+ "coupling_top": [
+  {
+   "id": "p_speed",
+   "label": "Print speed",
+   "category": "Process parameters",
+   "objectives": 28,
+   "single": 9,
+   "mixed": 19,
+   "depends": 0
+  },
+  {
+   "id": "t_layer_type",
+   "label": "Layer type",
+   "category": "Path",
+   "objectives": 27,
+   "single": 0,
+   "mixed": 0,
+   "depends": 27
+  },
+  {
+   "id": "p_layer_h",
+   "label": "Layer height",
+   "category": "Process parameters",
+   "objectives": 26,
+   "single": 9,
+   "mixed": 17,
+   "depends": 0
+  },
+  {
+   "id": "p_width",
+   "label": "Extrusion width",
+   "category": "Process parameters",
+   "objectives": 25,
+   "single": 10,
+   "mixed": 15,
+   "depends": 0
+  },
+  {
+   "id": "p_t_nozzle",
+   "label": "Nozzle temperature",
+   "category": "Process parameters",
+   "objectives": 25,
+   "single": 10,
+   "mixed": 15,
+   "depends": 0
+  },
+  {
+   "id": "m_hot",
+   "label": "Hotend temperature & melt capacity",
+   "category": "Machine",
+   "objectives": 24,
+   "single": 6,
+   "mixed": 18,
+   "depends": 0
+  },
+  {
+   "id": "mat_moist",
+   "label": "Moisture content of the filament",
+   "category": "Material (feedstock)",
+   "objectives": 24,
+   "single": 9,
+   "mixed": 15,
+   "depends": 0
+  },
+  {
+   "id": "pp_anneal",
+   "label": "Annealing",
+   "category": "Post-processing",
+   "objectives": 24,
+   "single": 9,
+   "mixed": 15,
+   "depends": 0
+  },
+  {
+   "id": "e_hum",
+   "label": "Ambient humidity",
+   "category": "Environment",
+   "objectives": 24,
+   "single": 9,
+   "mixed": 15,
+   "depends": 0
+  },
+  {
+   "id": "mat_visc",
+   "label": "Melt fluidity (melt flow rate)",
+   "category": "Material (feedstock)",
+   "objectives": 23,
+   "single": 8,
+   "mixed": 15,
+   "depends": 0
+  }
+ ],
+ "inputs_reaching_any": 61,
+ "mean_objectives_per_input": 15.0,
+ "share_mixed": 0.27,
+ "tradeoff_pairs": {
+  "conflict": 60,
+  "possible conflict": 389,
+  "synergy": 160
+ },
+ "most_conflicting_inputs": [
+  [
+   "Path spacing (air gap)",
+   8
+  ],
+  [
+   "Machining",
+   8
+  ],
+  [
+   "Top / bottom layers",
+   8
+  ],
+  [
+   "Infill density",
+   6
+  ],
+  [
+   "Number of perimeters",
+   6
+  ],
+  [
+   "Smoothing",
+   6
+  ],
+  [
+   "Coating",
+   6
+  ],
+  [
+   "Layer height",
+   4
+  ]
+ ],
+ "evidence_coverage": {
+  "Material (as printed)": {
+   "links": 35,
+   "with_evidence": 9
+  },
+  "Geometric accuracy": {
+   "links": 44,
+   "with_evidence": 17
+  },
+  "Surface quality": {
+   "links": 29,
+   "with_evidence": 13
+  },
+  "Mechanical properties": {
+   "links": 109,
+   "with_evidence": 55
+  },
+  "Part performance": {
+   "links": 12,
+   "with_evidence": 0
+  },
+  "Production": {
+   "links": 35,
+   "with_evidence": 4
+  },
+  "Manufacturability": {
+   "links": 17,
+   "with_evidence": 4
+  },
+  "Mass": {
+   "links": 5,
+   "with_evidence": 0
+  },
+  "(mechanistic links, all)": {
+   "links": 362,
+   "with_evidence": 79
+  },
+  "(direct links, all)": {
+   "links": 64,
+   "with_evidence": 64
+  }
+ }
+}

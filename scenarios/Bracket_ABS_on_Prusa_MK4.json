@@ -1,0 +1,21 @@
+{
+  "name": "Bracket ABS on Prusa MK4",
+  "process": "MEX",
+  "machine": "prusa_mk4",
+  "material": "abs",
+  "category_states": {
+    "Machine": "fixed",
+    "Post-processing": "disabled"
+  },
+  "node_states": {},
+  "link_states": {},
+  "objectives": [
+    "o_part_load",
+    "o_dim",
+    "o_time"
+  ],
+  "include_drafts": true,
+  "max_detail": 4,
+  "direct_links": "auto",
+  "notes": "ICED case study (Section 5.2): bracket, machine fixed, post-processing off."
+}

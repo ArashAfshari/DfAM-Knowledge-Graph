@@ -1,0 +1,720 @@
+[
+ {
+  "link": "L006",
+  "source": "Moisture content of the filament",
+  "target": "Thermal degradation of the polymer",
+  "direct": false,
+  "kind": "contradicting row",
+  "evidence": [
+   [
+    "Lendvai et al. (2024)",
+    "none",
+    "contradicts",
+    "PLA",
+    "Chromatography and calorimetry showed no considerable change of molecular integrity with storage humidity."
+   ]
+  ],
+  "nets": {
+   "PLA (semi-crystalline)": "+",
+   "ABS (amorphous)": "+"
+  },
+  "cls": "c",
+  "res": {
+   "PLA (semi-crystalline)": {
+    "net": "+",
+    "n_paths": 1,
+    "paths": [
+     [
+      "+",
+      "direct"
+     ]
+    ]
+   },
+   "ABS (amorphous)": {
+    "net": "+",
+    "n_paths": 1,
+    "paths": [
+     [
+      "+",
+      "direct"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "link": "L056",
+  "source": "Print speed",
+  "target": "Interlayer bonding",
+  "direct": false,
+  "kind": "contradicting row",
+  "evidence": [
+   [
+    "McIlroy et al. (2017)",
+    "-",
+    "supports",
+    "amorphous polymer, model",
+    "Model: high shear rates in the nozzle deform and disentangle the melt before welding; the lower entanglement explains reduced weld strength."
+   ],
+   [
+    "Vaes et al. (2021)",
+    "none",
+    "contradicts",
+    "nylon copolymers",
+    "Print speed had a negligible effect on interlayer bond strength."
+   ]
+  ],
+  "nets": {
+   "PLA (semi-crystalline)": "-",
+   "ABS (amorphous)": "-"
+  },
+  "cls": "c",
+  "res": {
+   "PLA (semi-crystalline)": {
+    "net": "-",
+    "n_paths": 3,
+    "paths": [
+     [
+      "-",
+      "Melt temperature & fluidity at the nozzle > Interface temperature at deposition > Interlayer weld time above Tg"
+     ],
+     [
+      "-",
+      "direct"
+     ],
+     [
+      "-",
+      "Melt temperature & fluidity at the nozzle > Bead flattening & contact width"
+     ]
+    ]
+   },
+   "ABS (amorphous)": {
+    "net": "-",
+    "n_paths": 3,
+    "paths": [
+     [
+      "-",
+      "Melt temperature & fluidity at the nozzle > Interface temperature at deposition > Interlayer weld time above Tg"
+     ],
+     [
+      "-",
+      "direct"
+     ],
+     [
+      "-",
+      "Melt temperature & fluidity at the nozzle > Bead flattening & contact width"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "link": "L144",
+  "source": "Annealing",
+  "target": "Shrinkage",
+  "direct": false,
+  "kind": "contradicting row",
+  "evidence": [
+   [
+    "Yu et al. (2023)",
+    "+",
+    "supports",
+    "",
+    "All annealed parts shrank in the plane and expanded in thickness, up to 20 % linear strain, with negligible volume change."
+   ],
+   [
+    "Shbanah et al. (2023)",
+    "none",
+    "contradicts",
+    "PLA",
+    "No deformation was observed after heat treatment at 65 \u00b0C."
+   ],
+   [
+    "de Assis et al. (2025)",
+    "",
+    "mixed",
+    "high-heat PLA",
+    "Annealing tightened the dimensional spread of high-heat PLA parts."
+   ]
+  ],
+  "nets": {
+   "PLA (semi-crystalline)": "+",
+   "ABS (amorphous)": "+"
+  },
+  "cls": "c",
+  "res": {
+   "PLA (semi-crystalline)": {
+    "net": "+",
+    "n_paths": 2,
+    "paths": [
+     [
+      "+",
+      "direct"
+     ],
+     [
+      "+",
+      "Crystallinity > Thermal contraction"
+     ]
+    ]
+   },
+   "ABS (amorphous)": {
+    "net": "+",
+    "n_paths": 1,
+    "paths": [
+     [
+      "+",
+      "direct"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "link": "L321",
+  "source": "Layer height",
+  "target": "Tensile strength",
+  "direct": true,
+  "kind": "sign conflict",
+  "evidence": [
+   [
+    "Vieweger et al. (2024)",
+    "-",
+    "supports",
+    "",
+    "Smaller layer thickness gave higher strength; stiffness was not affected."
+   ],
+   [
+    "Gajjar et al. (2024)",
+    "-",
+    "supports",
+    "PLA",
+    "Tensile strength rose by up to 12 % when layer thickness decreased from 0.4 to 0.2 mm."
+   ],
+   [
+    "Menargues et al. (2025)",
+    "+",
+    "supports",
+    "PLA, ABS, PETG; 495 specimens",
+    "Tensile load rose with layer height (PLA: 995 N at 0.10 mm, 1355 N at 0.30 mm)."
+   ],
+   [
+    "Syrlybayev et al. (2021)",
+    "",
+    "supports",
+    "",
+    "Review: layer thickness was the most important of the parameters studied."
+   ],
+   [
+    "Algarni et al. (2021)",
+    "",
+    "supports",
+    "PLA, ABS, PEEK, PETG",
+    "Literature-based ANOVA: infill percentage, then layer thickness, were the most influential parameters for most materials."
+   ]
+  ],
+  "nets": {
+   "PLA (semi-crystalline)": "mixed",
+   "ABS (amorphous)": "mixed"
+  },
+  "cls": "a",
+  "res": {
+   "PLA (semi-crystalline)": {
+    "net": "mixed",
+    "n_paths": 10,
+    "paths": [
+     [
+      "-",
+      "Bead flattening & contact width > Porosity / void content"
+     ],
+     [
+      "-",
+      "Bead flattening & contact width > Interlayer bonding"
+     ],
+     [
+      "-",
+      "Bead flattening & contact width > Bead-to-bead bonding"
+     ],
+     [
+      "+",
+      "Cooling rate > Interlayer weld time above Tg > Interlayer bonding"
+     ],
+     [
+      "+",
+      "Cooling rate > Interlayer weld time above Tg > Bead-to-bead bonding"
+     ],
+     [
+      "+",
+      "Cooling rate > Crystallinity"
+     ],
+     [
+      "-",
+      "Cooling rate > Crystallinity > Interlayer bonding"
+     ],
+     [
+      "-",
+      "Bead flattening & contact width > Porosity / void content > Stress concentration"
+     ]
+    ]
+   },
+   "ABS (amorphous)": {
+    "net": "mixed",
+    "n_paths": 8,
+    "paths": [
+     [
+      "-",
+      "Bead flattening & contact width > Porosity / void content"
+     ],
+     [
+      "-",
+      "Bead flattening & contact width > Interlayer bonding"
+     ],
+     [
+      "-",
+      "Bead flattening & contact width > Bead-to-bead bonding"
+     ],
+     [
+      "+",
+      "Cooling rate > Interlayer weld time above Tg > Interlayer bonding"
+     ],
+     [
+      "+",
+      "Cooling rate > Interlayer weld time above Tg > Bead-to-bead bonding"
+     ],
+     [
+      "-",
+      "Bead flattening & contact width > Porosity / void content > Stress concentration"
+     ],
+     [
+      "-",
+      "Stair-step effect > Surface roughness (Ra, Rz) > Stress concentration"
+     ],
+     [
+      "-",
+      "Overhang defects > Surface roughness (Ra, Rz) > Stress concentration"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "link": "L322",
+  "source": "Nozzle temperature",
+  "target": "Tensile strength",
+  "direct": true,
+  "kind": "sign conflict",
+  "evidence": [
+   [
+    "Gajjar et al. (2024)",
+    "+",
+    "supports",
+    "PLA",
+    "Tensile strength rose by up to 10 % when nozzle temperature increased from 200 to 220 \u00b0C."
+   ],
+   [
+    "Menargues et al. (2025)",
+    "optimum",
+    "supports",
+    "PLA, ABS, PETG",
+    "Material-dependent: PLA gained up to 230 \u00b0C (+17 %), ABS lost strength above 220 \u00b0C."
+   ],
+   [
+    "Pang et al. (2024)",
+    "+",
+    "supports",
+    "PLA, 180-260 \u00b0C",
+    "About 40 % difference in tensile strength between 180 and 260 \u00b0C; fewer and smaller voids at higher temperature."
+   ],
+   [
+    "Mukras et al. (2026)",
+    "-",
+    "contradicts",
+    "ABS, central composite design, 75 specimens",
+    "Within 220-260 \u00b0C a lower printing temperature gave higher UTS, toughness and strain (best 220 \u00b0C); chamber temperature x fan speed interaction was significant for UTS."
+   ]
+  ],
+  "nets": {
+   "PLA (semi-crystalline)": "mixed",
+   "ABS (amorphous)": "mixed"
+  },
+  "cls": "a",
+  "res": {
+   "PLA (semi-crystalline)": {
+    "net": "mixed",
+    "n_paths": 12,
+    "paths": [
+     [
+      "-",
+      "Thermal degradation of the polymer"
+     ],
+     [
+      "+",
+      "Melt temperature & fluidity at the nozzle > Interface temperature at deposition > Interlayer weld time above Tg > Interlayer bonding"
+     ],
+     [
+      "+",
+      "Melt temperature & fluidity at the nozzle > Interface temperature at deposition > Interlayer weld time above Tg > Bead-to-bead bonding"
+     ],
+     [
+      "-",
+      "Melt temperature & fluidity at the nozzle > Start/stop & seam defects > Stress concentration"
+     ],
+     [
+      "-",
+      "Melt temperature & fluidity at the nozzle > Start/stop & seam defects > Porosity / void content"
+     ],
+     [
+      "+",
+      "Melt temperature & fluidity at the nozzle > Bead flattening & contact width > Interlayer bonding"
+     ],
+     [
+      "+",
+      "Melt temperature & fluidity at the nozzle > Bead flattening & contact width > Bead-to-bead bonding"
+     ],
+     [
+      "+",
+      "Melt temperature & fluidity at the nozzle > Bead flattening & contact width > Porosity / void content"
+     ]
+    ]
+   },
+   "ABS (amorphous)": {
+    "net": "mixed",
+    "n_paths": 12,
+    "paths": [
+     [
+      "-",
+      "Thermal degradation of the polymer"
+     ],
+     [
+      "+",
+      "Melt temperature & fluidity at the nozzle > Interface temperature at deposition > Interlayer weld time above Tg > Interlayer bonding"
+     ],
+     [
+      "+",
+      "Melt temperature & fluidity at the nozzle > Interface temperature at deposition > Interlayer weld time above Tg > Bead-to-bead bonding"
+     ],
+     [
+      "-",
+      "Melt temperature & fluidity at the nozzle > Start/stop & seam defects > Stress concentration"
+     ],
+     [
+      "-",
+      "Melt temperature & fluidity at the nozzle > Start/stop & seam defects > Porosity / void content"
+     ],
+     [
+      "+",
+      "Melt temperature & fluidity at the nozzle > Bead flattening & contact width > Interlayer bonding"
+     ],
+     [
+      "+",
+      "Melt temperature & fluidity at the nozzle > Bead flattening & contact width > Bead-to-bead bonding"
+     ],
+     [
+      "+",
+      "Melt temperature & fluidity at the nozzle > Bead flattening & contact width > Porosity / void content"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "link": "L330",
+  "source": "Annealing",
+  "target": "Tensile strength",
+  "direct": true,
+  "kind": "sign conflict",
+  "evidence": [
+   [
+    "Shewakh et al. (2026)",
+    "+",
+    "supports",
+    "PLA+",
+    "Every annealed condition was stronger than the non-annealed baseline; optimum +18.2 % at 70 \u00b0C for 60 min."
+   ],
+   [
+    "Shbanah et al. (2023)",
+    "+",
+    "supports",
+    "PLA",
+    "Heat treatment at 65 \u00b0C for 5 h raised tensile strength by 35 %."
+   ],
+   [
+    "Kahya et al. (2025)",
+    "+",
+    "supports",
+    "PLA",
+    "Optimised annealing improved tensile, flexural, compressive and impact strength; temperature was the dominant factor."
+   ],
+   [
+    "Butt et al. (2020)",
+    "+",
+    "mixed",
+    "PLA, ABS, ASA",
+    "PLA gained considerably; ABS and ASA were less receptive to annealing."
+   ],
+   [
+    "Torres et al. (2022)",
+    "-",
+    "contradicts",
+    "ABS",
+    "For ABS, annealing and vapour smoothing generally decreased mechanical properties."
+   ],
+   [
+    "\u00dclke (2026)",
+    "+",
+    "supports",
+    "ABS, annealing 100-140 \u00b0C, 20-60 min",
+    "Tensile strength rose from 26.7 to 30.8 MPa (+15 %) after 140 \u00b0C / 60 min; temperature dominated, holding time mattered little."
+   ]
+  ],
+  "nets": {
+   "PLA (semi-crystalline)": "mixed",
+   "ABS (amorphous)": "+"
+  },
+  "cls": "ab",
+  "res": {
+   "PLA (semi-crystalline)": {
+    "net": "mixed",
+    "n_paths": 5,
+    "paths": [
+     [
+      "+",
+      "Crystallinity"
+     ],
+     [
+      "+",
+      "Interlayer bonding"
+     ],
+     [
+      "+",
+      "Porosity / void content"
+     ],
+     [
+      "-",
+      "Crystallinity > Interlayer bonding"
+     ],
+     [
+      "+",
+      "Porosity / void content > Stress concentration"
+     ]
+    ]
+   },
+   "ABS (amorphous)": {
+    "net": "+",
+    "n_paths": 3,
+    "paths": [
+     [
+      "+",
+      "Interlayer bonding"
+     ],
+     [
+      "+",
+      "Porosity / void content"
+     ],
+     [
+      "+",
+      "Porosity / void content > Stress concentration"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "link": "L355",
+  "source": "Print speed",
+  "target": "Dimensional deviation",
+  "direct": true,
+  "kind": "sign conflict",
+  "evidence": [
+   [
+    "Agarwal et al. (2021)",
+    "-",
+    "supports",
+    "ABS",
+    "Higher print speed gave better dimensional accuracy."
+   ],
+   [
+    "Elkaseer et al. (2020)",
+    "+",
+    "supports",
+    "",
+    "High print speed harmed dimensional accuracy because it hinders accurate deposition."
+   ]
+  ],
+  "nets": {
+   "PLA (semi-crystalline)": "mixed",
+   "ABS (amorphous)": "mixed"
+  },
+  "cls": "a",
+  "res": {
+   "PLA (semi-crystalline)": {
+    "net": "mixed",
+    "n_paths": 3,
+    "paths": [
+     [
+      "+",
+      "Extrusion consistency"
+     ],
+     [
+      "+",
+      "Motion errors"
+     ],
+     [
+      "-",
+      "Melt temperature & fluidity at the nozzle > Thermal contraction > Shrinkage"
+     ]
+    ]
+   },
+   "ABS (amorphous)": {
+    "net": "mixed",
+    "n_paths": 3,
+    "paths": [
+     [
+      "+",
+      "Extrusion consistency"
+     ],
+     [
+      "+",
+      "Motion errors"
+     ],
+     [
+      "-",
+      "Melt temperature & fluidity at the nozzle > Thermal contraction > Shrinkage"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "link": "L368",
+  "source": "Chamber temperature",
+  "target": "Warpage / distortion",
+  "direct": true,
+  "kind": "contradicting row",
+  "evidence": [
+   [
+    "Samy et al. (2021)",
+    "none",
+    "contradicts",
+    "polypropylene, simulation",
+    "Raising ambient temperature from 25 to 75 \u00b0C changed warpage by about 1 %: lower gradients and more crystallisation cancel out."
+   ],
+   [
+    "Aladag et al. (2026)",
+    "-",
+    "supports",
+    "ABS, large-scale non-planar",
+    "Keeping the material above its glass transition temperature significantly reduced skew deformation."
+   ],
+   [
+    "Jaber et al. (2025)",
+    "-",
+    "supports",
+    "ABS, enclosure 40-60 \u00b0C",
+    "Enclosure held at 40, 50, 60 \u00b0C: maximum error 1.46 mm at 40 \u00b0C and 0.22 mm at 60 \u00b0C."
+   ],
+   [
+    "Thermal Evaluation of Material Extrusion Process Parameters and Their Impact on Warping Deformation (2023)",
+    "-",
+    "supports",
+    "ABS, Digimat-AM simulation, Taguchi design",
+    "Chamber temperature was the second most influential factor on warping (simulation)."
+   ]
+  ],
+  "nets": {
+   "PLA (semi-crystalline)": "mixed",
+   "ABS (amorphous)": "-"
+  },
+  "cls": "ab",
+  "res": {
+   "PLA (semi-crystalline)": {
+    "net": "mixed",
+    "n_paths": 3,
+    "paths": [
+     [
+      "-",
+      "Thermal contraction > Residual stress"
+     ],
+     [
+      "-",
+      "Cooling rate > Thermal gradients in the part > Residual stress"
+     ],
+     [
+      "+",
+      "Cooling rate > Crystallinity > Thermal contraction > Residual stress"
+     ]
+    ]
+   },
+   "ABS (amorphous)": {
+    "net": "-",
+    "n_paths": 2,
+    "paths": [
+     [
+      "-",
+      "Thermal contraction > Residual stress"
+     ],
+     [
+      "-",
+      "Cooling rate > Thermal gradients in the part > Residual stress"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "link": "L376",
+  "source": "Smoothing",
+  "target": "Tensile strength",
+  "direct": true,
+  "kind": "sign conflict",
+  "evidence": [
+   [
+    "Torres et al. (2022)",
+    "-",
+    "supports",
+    "ABS",
+    "Both treatments generally decreased mechanical properties."
+   ],
+   [
+    "Demircali et al. (2024)",
+    "+",
+    "supports",
+    "ABS",
+    "Cold acetone vapour raised tensile strength by up to 20 %."
+   ],
+   [
+    "Namira et al. (2026)",
+    "-",
+    "supports",
+    "ABS",
+    "Short exposure kept the properties; longer exposure reduced tensile performance."
+   ]
+  ],
+  "nets": {
+   "PLA (semi-crystalline)": "+",
+   "ABS (amorphous)": "+"
+  },
+  "cls": "c",
+  "res": {
+   "PLA (semi-crystalline)": {
+    "net": "+",
+    "n_paths": 1,
+    "paths": [
+     [
+      "+",
+      "Surface roughness (Ra, Rz) > Stress concentration"
+     ]
+    ]
+   },
+   "ABS (amorphous)": {
+    "net": "+",
+    "n_paths": 1,
+    "paths": [
+     [
+      "+",
+      "Surface roughness (Ra, Rz) > Stress concentration"
+     ]
+    ]
+   }
+  }
+ }
+]
